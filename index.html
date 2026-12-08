@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#06152b">
+<title>ORBITA — Koinotni o‘rganish</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline">KOINOT HAQIDAGI BILIMLAR — CHEKSIZ IMKONIYATLAR</div>
+<header class="header">
+ <a class="logo" href="#home"><span class="logo-symbol">✦</span><span>ORBITA<small>LEARNING CENTER</small></span></a>
+ <button class="mobile-menu" id="mobileMenu" aria-label="Menyuni ochish">☰</button>
+ <nav id="nav"><a href="#discover">Kashf etish</a><a href="#resources">Resurslar</a><a href="#missions">Missiyalar</a><a href="#students">O‘quvchilar</a><a href="#educators">Ustozlar</a><a href="#planet-guide">Sayyoralar</a><a href="#lab">Laboratoriya</a><a href="#careers">Kasblar</a><a href="#news">Yangiliklar</a></nav>
+ <div class="header-right"><button class="icon-button" id="openSearch" aria-label="Qidiruv">⌕</button><button class="header-cta" data-open-modal="contact">Murojaat yuborish <span>↗</span></button></div>
+</header>
+<main id="home">
+<section class="hero">
+ <div class="hero-image" role="img" aria-label="Koinot va Yer sayyorasi"></div><div class="hero-shade"></div>
+ <div class="hero-content">
+  <div class="eyebrow"><i></i> SPACE TO LEARN · BILIMLAR OLAMI</div>
+  <h1>Koinotni o‘rganing.<br><em>Kelajakni kashf eting.</em></h1>
+  <p>Haqiqiy kosmik suratlar, ilmiy materiallar, interaktiv mashg‘ulotlar va yangi g‘oyalar bilan bilim chegaralarini kengaytiring.</p>
+  <div class="hero-actions"><a class="btn light" href="#resources">Resurslarni ko‘rish <b>↓</b></a><button class="btn outline" data-open-modal="about">Loyiha haqida <b>↗</b></button></div>
+ </div>
+ <div class="hero-caption"><span>01 / KOINOTNI KASHF ETING</span><span>NASA IMAGE & VIDEO LIBRARY MATERIALS</span></div>
+</section>
+<div class="ticker"><span>✦</span> SAYYORALAR <i>✦</i> YULDUZLAR <i>✦</i> MUHANDISLIK <i>✦</i> YER FANLARI <i>✦</i> KOSMIK MISSIYALAR <i>✦</i> TEXNOLOGIYA</div>
+<section class="intro section" id="discover">
+ <div class="section-kicker">01 — KASHFIYOTLAR OLAMIGA XUSH KELIBSIZ</div>
+ <div class="intro-grid"><h2>Har bir savol —<br><span>yangi kashfiyotning</span><br>boshlanishi.</h2><div><p class="lead">Koinot nihoyatda katta. Uni anglash esa bitta savoldan boshlanadi.</p><p class="muted">ORBITA — o‘quvchilar, ustozlar va ilm-fanga qiziquvchilar uchun yaratilgan mustaqil ta’lim portali. Bu yerda astronomiya, Yer fanlari, kosmik muhandislik va zamonaviy texnologiyalar bilan tanishishingiz mumkin.</p><button class="inline-link" data-open-modal="about">ORBITA haqida batafsil <b>↗</b></button></div></div>
+ <div class="stats"><div><b>01</b><span>QIZIQISHNI UYG‘OTISH</span></div><div><b>02</b><span>BILIMNI KENGAYTIRISH</span></div><div><b>03</b><span>AMALIY O‘RGANISH</span></div><div><b>∞</b><span>CHEKSIZ KASHFIYOT</span></div></div>
+</section>
+<section class="feature section" id="missions">
+ <div class="feature-photo"><img src="https://images-assets.nasa.gov/image/PIA18033/PIA18033~orig.jpg" alt="Yer va kosmik manzara" loading="lazy" onerror="this.src='https://images-assets.nasa.gov/image/iss064e vant/iss064e vant~orig.jpg'"><div class="photo-label">KOINOTDAN KO‘RINISH · NASA IMAGE LIBRARY</div></div>
+ <div class="feature-copy"><div class="section-kicker">02 — KATTA MISSIYALAR</div><h2>Bizning sayyoramiz —<br><span>ulkan koinotning</span><br>bir bo‘lagi.</h2><p class="muted">Kosmik tadqiqotlar Yer, Quyosh tizimi va olis galaktikalar haqidagi tasavvurimizni o‘zgartirmoqda. Har bir missiya yangi ma’lumot va yangi savollarni olib keladi.</p><button class="btn dark" data-open-modal="missions">Missiyalarni o‘rganish <b>↗</b></button></div>
+</section>
+<section class="resource-section section" id="resources">
+ <div class="section-head"><div><div class="section-kicker">03 — O‘RGANISH UCHUN</div><h2>Bilimlar <span>kutubxonasi</span></h2></div><p>Qiziqqan mavzuingizni tanlang. Kartani bosganingizda ma’lumot va murojaat oynasi shu sahifaning o‘zida ochiladi.</p></div>
+ <div class="resource-controls"><label class="search"><span>⌕</span><input id="searchInput" placeholder="Resurs yoki mavzuni qidiring..." type="search"></label><div class="chips" id="chips"><button class="chip selected" data-category="all">Barchasi</button><button class="chip" data-category="space">Kosmos</button><button class="chip" data-category="earth">Yer fanlari</button><button class="chip" data-category="stem">STEM</button><button class="chip" data-category="missions">Missiyalar</button></div></div>
+ <div class="resource-grid" id="resourceGrid">
+  <article class="resource-card" data-category="space" data-title="Quyosh tizimi" data-description="Quyosh, sayyoralar, mitti sayyoralar va ularning tabiiy yo‘ldoshlari bilan tanishing. Quyosh tizimining tuzilishi, sayyoralarning xususiyatlari va orbitalari haqida o‘rganing." data-search="quyosh tizimi sayyoralar astronomiya"><div class="resource-image"><img data-nasa="solar system planets" alt="Quyosh tizimi" loading="lazy"><span>KOSMOS</span></div><div class="resource-info"><small>ASTRONOMIYA · 6 DAQIQA</small><h3>Quyosh tizimi</h3><p>Sayyoralar va Quyosh atrofidagi sirli olam.</p><button class="card-link">Batafsil ko‘rish <b>↗</b></button></div></article>
+  <article class="resource-card" data-category="earth" data-title="Yer sayyorasi" data-description="Yer atmosferasi, okeanlar, muzliklar va iqlim tizimlari haqida bilib oling. Sun’iy yo‘ldoshlar yordamida sayyoramiz qanday kuzatilishini kashf eting." data-search="yer sayyorasi atmosfera okean iqlim"><div class="resource-image"><img data-nasa="Earth from space blue planet" alt="Yer sayyorasi kosmosdan" loading="lazy"><span>YER FANLARI</span></div><div class="resource-info"><small>YER FANLARI · 8 DAQIQA</small><h3>Yer — bizning uyimiz</h3><p>Sayyoramiz va undagi doimiy o‘zgarishlar.</p><button class="card-link">Batafsil ko‘rish <b>↗</b></button></div></article>
+  <article class="resource-card" data-category="missions" data-title="Mars tadqiqotlari" data-description="Mars roverlari, Qizil sayyoraning geologiyasi va kelajakdagi tadqiqotlar haqida ma’lumot oling. Robot qurilmalar sayyora yuzasini qanday o‘rganishini bilib oling." data-search="mars rover qizil sayyora missiya"><div class="resource-image"><img data-nasa="Mars Perseverance rover" alt="Mars roveri" loading="lazy"><span>MISSIYALAR</span></div><div class="resource-info"><small>PLANETOLOGIYA · 7 DAQIQA</small><h3>Mars tadqiqotlari</h3><p>Qizil sayyorani o‘rganuvchi robotlar.</p><button class="card-link">Batafsil ko‘rish <b>↗</b></button></div></article>
+  <article class="resource-card" data-category="space" data-title="James Webb teleskopi" data-description="James Webb kosmik teleskopi infraqizil kuzatuvlar orqali uzoq galaktikalar, yulduzlar tug‘iladigan hududlar va ekzoplanetalarni o‘rganadi." data-search="james webb teleskop galaktika yulduz"><div class="resource-image"><img data-nasa="James Webb Space Telescope deep field" alt="James Webb teleskopi tasviri" loading="lazy"><span>TELESKOPLAR</span></div><div class="resource-info"><small>ASTROFIZIKA · 9 DAQIQA</small><h3>James Webb teleskopi</h3><p>Olamning eng uzoq manzaralariga nazar.</p><button class="card-link">Batafsil ko‘rish <b>↗</b></button></div></article>
+  <article class="resource-card" data-category="stem" data-title="Kosmik muhandislik" data-description="Kosmik apparatlar, robototexnika, muhandislik dizayni va ilmiy asboblar qanday yaratilishini o‘rganing. Muhandislik fikrlashining asosiy bosqichlari bilan tanishing." data-search="muhandislik robototexnika texnologiya STEM"><div class="resource-image"><img data-nasa="NASA spacecraft engineering clean room" alt="Kosmik muhandislik" loading="lazy"><span>STEM</span></div><div class="resource-info"><small>MUHANDISLIK · 10 DAQIQA</small><h3>Kosmik muhandislik</h3><p>G‘oyadan kosmik apparatgacha bo‘lgan yo‘l.</p><button class="card-link">Batafsil ko‘rish <b>↗</b></button></div></article>
+  <article class="resource-card" data-category="space" data-title="Yulduzlar va galaktikalar" data-description="Yulduzlarning hayot sikli, tumanliklar, galaktikalar va koinotning kengayishi haqida boshlang‘ich tushunchalarni o‘rganing." data-search="yulduzlar galaktika tumanlik koinot"><div class="resource-image"><img data-nasa="Hubble nebula galaxy stars" alt="Yulduzlar va galaktikalar" loading="lazy"><span>KOINOT</span></div><div class="resource-info"><small>ASTRONOMIYA · 11 DAQIQA</small><h3>Yulduzlar va galaktikalar</h3><p>Yulduzlar qanday tug‘iladi va o‘zgaradi?</p><button class="card-link">Batafsil ko‘rish <b>↗</b></button></div></article>
+  <article class="resource-card" data-category="earth" data-title="Iqlim va atmosfera" data-description="Atmosferaning qatlamlari, ob-havo, iqlim va Yerning energiya muvozanati haqida sodda tushuntirishlar." data-search="iqlim atmosfera ob havo yer"><div class="resource-image"><img data-nasa="Earth atmosphere horizon from ISS" alt="Yer atmosferasi" loading="lazy"><span>YER FANLARI</span></div><div class="resource-info"><small>ATMOSFERA · 5 DAQIQA</small><h3>Iqlim va atmosfera</h3><p>Sayyoramizni o‘rab turgan havo qatlami.</p><button class="card-link">Batafsil ko‘rish <b>↗</b></button></div></article>
+  <article class="resource-card" data-category="missions" data-title="Oyga qaytish" data-description="Artemis dasturi, Oy yuzasidagi tadqiqotlar va insoniyatning uzoq muddatli kosmik izlanishlari haqida tanishing." data-search="oy artemis astronavt oyga qaytish"><div class="resource-image"><img data-nasa="NASA Artemis Moon rocket astronauts" alt="Oy tadqiqotlari" loading="lazy"><span>ARTEMIS</span></div><div class="resource-info"><small>INSONIYAT MISSIYASI · 8 DAQIQA</small><h3>Oyga qaytish</h3><p>Insoniyatning yangi Oy tadqiqotlari.</p><button class="card-link">Batafsil ko‘rish <b>↗</b></button></div></article>
+  <article class="resource-card" data-category="stem" data-title="Robotlar va avtomatika" data-description="Kosmik robotlar, masofadan boshqarish, sensorlar va avtomatik tizimlarning ilmiy izlanishlardagi o‘rni." data-search="robot avtomatika rover STEM"><div class="resource-image"><img data-nasa="NASA space robot robotic arm" alt="Kosmik robototexnika" loading="lazy"><span>STEM</span></div><div class="resource-info"><small>ROBOTOTEXNIKA · 7 DAQIQA</small><h3>Robotlar va avtomatika</h3><p>Inson yordamchilari — aqlli robotlar.</p><button class="card-link">Batafsil ko‘rish <b>↗</b></button></div></article>
+ </div><p id="noResults" class="no-results" hidden>Bu so‘rov bo‘yicha resurs topilmadi.</p>
+ <div class="center"><button class="btn dark" id="loadMore">Yana resurslarni ko‘rsatish <b>＋</b></button></div>
+</section>
+<section class="audience section" id="students">
+ <div class="section-kicker">04 — KIMLAR UCHUN?</div><h2>O‘rganish yo‘li <span>har kim uchun.</span></h2>
+ <div class="audience-grid">
+  <article><div class="aud-icon">◉</div><small>01 / O‘QUVCHILAR</small><h3>Qiziqishni bilimga aylantiring</h3><p>Oddiy tushuntirishlar, kosmik suratlar va mustaqil o‘rganish uchun mavzular.</p><button data-open-modal="students">Ma’lumot olish ↗</button></article>
+  <article id="educators"><div class="aud-icon">▤</div><small>02 / USTOZLAR</small><h3>Darslaringizga yangi ruh bering</h3><p>Ta’limiy g‘oyalar, mavzular va sinfda foydalanish mumkin bo‘lgan manbalar.</p><button data-open-modal="educators">Ma’lumot olish ↗</button></article>
+  <article><div class="aud-icon">⌘</div><small>03 / TALABALAR</small><h3>Ilmiy izlanish sari qadam</h3><p>Astronomiya, muhandislik va fan-texnika yo‘nalishlariga kirish.</p><button data-open-modal="students">Ma’lumot olish ↗</button></article>
+ </div>
+</section>
+<section class="news section" id="news"><div class="section-head"><div><div class="section-kicker">05 — SO‘NGGI MAVZULAR</div><h2>Yangiliklar va <span>maqolalar</span></h2></div><p>Ilm-fan va koinotdagi muhim voqealar bilan tanishing.</p></div>
+ <div class="news-grid">
+  <article><img src="https://images-assets.nasa.gov/image/PIA26141/PIA26141~orig.jpg" alt="Kosmik tasvir" loading="lazy"><div><small>ASTRONOMIYA · MAQOLA</small><h3>Uzoq koinotdan kelgan yorug‘lik</h3><p>Teleskoplar yordamida olamning olis hududlarini qanday kuzatamiz?</p><button data-open-modal="news1">Maqolani ko‘rish ↗</button></div></article>
+  <article><img src="https://images-assets.nasa.gov/image/iss067e003215/iss067e003215~orig.jpg" alt="Xalqaro kosmik stansiya" loading="lazy"><div><small>INSONIYAT · KOSMIK HAYOT</small><h3>Orbita laboratoriyasidagi hayot</h3><p>Xalqaro kosmik stansiyada ilmiy tajribalar qanday o‘tkaziladi?</p><button data-open-modal="news2">Maqolani ko‘rish ↗</button></div></article>
+  <article><img src="https://images-assets.nasa.gov/image/PIA25046/PIA25046~orig.jpg" alt="Mars yuzasi" loading="lazy"><div><small>MISSIYALAR · TADQIQOT</small><h3>Robotlar bilan yangi olamlarni o‘rganish</h3><p>Avtomatik tadqiqot qurilmalari olis sayyoralardan ma’lumot yuboradi.</p><button data-open-modal="news3">Maqolani ko‘rish ↗</button></div></article>
+ </div>
+</section>
+
+<section class="planet-guide section" id="planet-guide">
+ <div class="section-kicker">07 — QUYOSH TIZIMI ENSIKLOPEDIYASI</div>
+ <div class="section-head"><div><h2>Sayyoralar <span>olamiga sayohat</span></h2></div><p>Quyosh tizimidagi turli olamlarni taqqoslang. Har bir sayyora o‘ziga xos muhit, tuzilish va sirlarni yashiradi.</p></div>
+ <div class="planet-grid">
+  <article><img data-nasa="Mercury planet NASA" alt="Merkuriy" loading="lazy"><div><small>01 · ICHKI SAYYORA</small><h3>Merkuriy</h3><p>Quyoshga eng yaqin sayyora. Uning yuzasi ko‘plab kraterlar bilan qoplangan.</p><button data-open-modal="mercury">Sayyorani o‘rganish ↗</button></div></article>
+  <article><img data-nasa="Venus planet NASA" alt="Venera" loading="lazy"><div><small>02 · ICHKI SAYYORA</small><h3>Venera</h3><p>Qalin atmosfera va kuchli issiqxona ta’siri bilan ajralib turadi.</p><button data-open-modal="venus">Sayyorani o‘rganish ↗</button></div></article>
+  <article><img data-nasa="Jupiter planet NASA" alt="Yupiter" loading="lazy"><div><small>05 · GAZ GIGANTI</small><h3>Yupiter</h3><p>Quyosh tizimidagi eng katta sayyora. Unda ulkan atmosfera bo‘ronlari kuzatiladi.</p><button data-open-modal="jupiter">Sayyorani o‘rganish ↗</button></div></article>
+  <article><img data-nasa="Saturn planet rings NASA" alt="Saturn" loading="lazy"><div><small>06 · GAZ GIGANTI</small><h3>Saturn</h3><p>Muz va tosh bo‘laklaridan tashkil topgan yorqin halqalari bilan mashhur.</p><button data-open-modal="saturn">Sayyorani o‘rganish ↗</button></div></article>
+ </div>
+ <p class="section-footnote">Sayyoralar haqidagi matnlar tanishuv uchun qisqacha ma’lumotdir. Batafsil ilmiy ma’lumotlar tegishli kosmik tadqiqotlar manbalarida beriladi.</p>
+</section>
+
+<section class="lab section" id="lab">
+ <div class="section-kicker">08 — AMALIY O‘RGANISH MAYDONI</div>
+ <div class="section-head"><div><h2>Kosmik <span>laboratoriya</span></h2></div><p>Oddiy savollar, kuzatuv topshiriqlari va kichik mashqlar orqali ilmiy fikrlashni rivojlantiring.</p></div>
+ <div class="lab-grid">
+  <article class="lab-main"><div class="lab-visual"><img data-nasa="Earth moon space NASA" alt="Yer va Oy" loading="lazy"><span>TAJRIBA 01</span></div><div class="lab-copy"><small>ASTRONOMIYA · KUZATUV</small><h3>Oy fazalarini kuzating</h3><p>Oy ko‘rinishi vaqt davomida o‘zgaradi. Bir necha kun davomida uning shaklini kuzatib, kundalik qaydlar tuzing. Kuzatuv vaqti hamda ob-havo sharoitini yozib boring.</p><button data-open-modal="moonlab">Topshiriq haqida ↗</button></div></article>
+  <article><div class="lab-symbol">◎</div><small>TAJRIBA 02 · YER FANLARI</small><h3>Bulutlarni kuzatish</h3><p>Bulutlarning shakli va harakatini kuzating. Turli kunlardagi kuzatuvlarni solishtirib, ob-havo bilan bog‘liqligini izohlang.</p><button data-open-modal="cloudlab">Topshiriqni ochish ↗</button></article>
+  <article><div class="lab-symbol">⌘</div><small>TAJRIBA 03 · MUHANDISLIK</small><h3>Robot qanday ishlaydi?</h3><p>Robotning sensor, boshqaruv tizimi va harakat qismlari qanday vazifa bajarishini o‘rganing. Oddiy algoritm tuzib ko‘ring.</p><button data-open-modal="robotlab">Topshiriqni ochish ↗</button></article>
+ </div>
+</section>
+
+<section class="timeline-section section" id="timeline">
+ <div class="section-kicker">09 — TADQIQOTLAR TARIXI</div>
+ <div class="section-head"><div><h2>Kosmosga yo‘l: <span>muhim bosqichlar</span></h2></div><p>Insoniyatning koinotni o‘rganish yo‘lidagi ayrim tarixiy voqealar.</p></div>
+ <div class="timeline">
+  <article><b>1957</b><div><h3>Sputnik 1</h3><p>Yerning birinchi sun’iy yo‘ldoshi orbitaga chiqarildi va kosmik davr boshlandi.</p></div></article>
+  <article><b>1969</b><div><h3>Oyga ilk inson qadami</h3><p>Apollo 11 missiyasi davomida insonlar ilk bor Oy yuzasiga qadam qo‘ydi.</p></div></article>
+  <article><b>1990</b><div><h3>Hubble kosmik teleskopi</h3><p>Hubble teleskopi orbitaga chiqarilib, koinotni kuzatish imkoniyatlarini kengaytirdi.</p></div></article>
+  <article><b>1998</b><div><h3>Xalqaro kosmik stansiya</h3><p>Xalqaro hamkorlik asosidagi orbital laboratoriya qurilishi boshlandi.</p></div></article>
+  <article><b>2021</b><div><h3>James Webb teleskopi</h3><p>Webb teleskopi koinotni infraqizil diapazonda o‘rganish uchun kosmosga yo‘l oldi.</p></div></article>
+ </div>
+</section>
+
+<section class="careers section" id="careers">
+ <div class="section-kicker">10 — KELAJAK KASBLARI</div>
+ <div class="section-head"><div><h2>Koinotni o‘rganuvchi <span>mutaxassislar</span></h2></div><p>Kosmik tadqiqotlar ko‘plab fan va kasblar hamkorligini talab qiladi.</p></div>
+ <div class="career-grid">
+  <article><div>✦</div><h3>Astronom</h3><p>Yulduzlar, sayyoralar, galaktikalar va boshqa osmon jismlarini kuzatadi hamda tahlil qiladi.</p><button data-open-modal="astronom">Kasb haqida ↗</button></article>
+  <article><div>⌘</div><h3>Muhandis</h3><p>Kosmik apparatlar, asboblar, aloqa va boshqaruv tizimlarini loyihalashda qatnashadi.</p><button data-open-modal="engineer">Kasb haqida ↗</button></article>
+  <article><div>⌁</div><h3>Planetolog</h3><p>Sayyoralar, ularning yo‘ldoshlari, yuzasi va geologik jarayonlarini o‘rganadi.</p><button data-open-modal="planetologist">Kasb haqida ↗</button></article>
+  <article><div>⌬</div><h3>Dasturchi</h3><p>Ilmiy ma’lumotlarni qayta ishlash, simulyatsiya va robotlarni boshqarish dasturlarini yaratadi.</p><button data-open-modal="programmer">Kasb haqida ↗</button></article>
+ </div>
+</section>
+
+<section class="pathways section" id="pathways">
+ <div class="section-kicker">06 — O‘Z YO‘LINGIZNI TANLANG</div>
+ <div class="section-head"><div><h2>Bilim sari <span>uchta qadam</span></h2></div><p>Qiziqishingizga mos yo‘nalishni tanlang va o‘rganishni boshlang.</p></div>
+ <div class="pathway-grid">
+  <article><span>01</span><div class="pathway-icon">✧</div><h3>Kashf eting</h3><p>Koinot, sayyoralar va Yer haqidagi asosiy tushunchalarni o‘rganing.</p><button data-open-modal="students">Boshlash ↗</button></article>
+  <article><span>02</span><div class="pathway-icon">⌘</div><h3>Tajriba qiling</h3><p>STEM, muhandislik va kuzatuv mashg‘ulotlari bilan bilimni mustahkamlang.</p><button data-open-modal="educators">Yo‘nalishni ko‘rish ↗</button></article>
+  <article><span>03</span><div class="pathway-icon">◎</div><h3>Savol bering</h3><p>O‘zingizni qiziqtirgan mavzu bo‘yicha ORBITA jamoasiga murojaat yuboring.</p><button data-open-modal="contact">Murojaat qilish ↗</button></article>
+ </div>
+</section>
+<section class="newsletter">
+ <div><div class="section-kicker">06 — ALOQADA QOLING</div><h2>Yangi bilimlar sari<br><span>birga qadam qo‘ying.</span></h2><p>Taklif yoki savolingiz bo‘lsa, bizga yozing. Xabaringiz Telegram botga yuboriladi.</p></div>
+ <button class="btn light" data-open-modal="contact">Murojaat yuborish <b>↗</b></button>
+</section>
+</main>
+<footer><a class="logo" href="#home"><span class="logo-symbol">✦</span><span>ORBITA<small>LEARNING CENTER</small></span></a><p>Bilim olami cheksiz. O‘rganishda davom eting.</p><div class="footer-links"><a href="#resources">Resurslar</a><a href="#missions">Missiyalar</a><a href="#students">O‘quvchilar</a><a href="#educators">Ustozlar</a><a href="https://www.nasa.gov/learning-resources/" target="_blank" rel="noopener">NASA rasmiy sayti ↗</a></div><small>© 2026 ORBITA. Mustaqil ta’lim loyihasi. NASA bilan rasmiy aloqasi yo‘q. Suratlar NASA Image and Video Library manbalaridan olinadi.</small></footer>
+
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+ <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <button class="modal-close" id="modalClose" aria-label="Yopish">×</button>
+  <div class="modal-kicker">ORBITA · MA’LUMOT OYNASI</div><h2 id="modalTitle">Ma’lumot</h2><p id="modalDescription" class="modal-description"></p>
+  <div id="modalExtra" class="modal-extra"></div>
+  <form id="modalForm" class="modal-form">
+   <div class="form-title">Ma’lumot qoldirish</div><p>Formani to‘ldiring. Murojaatingiz Telegram botga yuboriladi.</p>
+   <input type="hidden" name="topic" id="formTopic" value="Umumiy murojaat">
+   <label>Ismingiz<input name="name" required maxlength="80" placeholder="Ismingiz"></label>
+   <label>Telefon yoki Telegram (ixtiyoriy)<input name="contact" maxlength="120" placeholder="+998... yoki @username"></label>
+   <label>Xabaringiz<textarea name="message" required maxlength="1500" rows="3" placeholder="Savolingiz yoki murojaatingiz..."></textarea></label>
+   <label class="consent"><input type="checkbox" name="consent" required><span>Ushbu ma’lumotlarim murojaatimni ko‘rib chiqish uchun Telegram botga yuborilishiga roziman.</span></label>
+   <button class="btn dark send-button" type="submit">Yuborish <b>↗</b></button><div id="formStatus" role="status" class="form-status"></div>
+  </form>
+ </section>
+</div>
+<script src="script.js"></script>
+</body></html>
